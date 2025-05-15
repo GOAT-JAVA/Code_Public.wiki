@@ -7,4 +7,4 @@ Welcome to my **repository** of useful codes! **Click** on a **category** to see
 - [🔵 HTML](html.html)
 - [🟢 CSS](css.html)
 - [🟡 JavaScript](js.html)
-- [🟥 Python](python.html)
+- [🟥 Python](https://github.com/GOAT-JAVA/Code_Public/wiki/Python-Code)
