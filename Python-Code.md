@@ -2,4 +2,4 @@
 
 - [Palindrome Checker (Python)](https://github.com/GOAT-JAVA/Code_Public/wiki/Palindrome-Checker-(Python))
 
-- [Prime Number Checker (Python)](https://github.com/GOAT-JAVA/Code_Public/blob/main/Prime%20Number%20Checker%20(Python))
+- [Prime Number Checker (Python)](https://github.com/GOAT-JAVA/Code_Public/wiki/Prime-Number-Checker-(Python))
